@@ -18,7 +18,7 @@ https://www.doomworld.com/forum/topic/110822-doom-sound-bulb-hd-sounds-that-stay
 Credits to osjclatchford for assets:
 https://forum.zdoom.org/viewtopic.php?t=35861
 
-Credits to Kazudra for ingenious way of adding brightmaps to animated textures:
+Credits to Kazudra for ingenious way of applying brightmaps to animated textures:
 https://forum.zdoom.org/viewtopic.php?t=67607
 
 Credits to Nash Muhandes for blood decals:
